@@ -1,4 +1,4 @@
-import Examsnavbar from "../components/Examsnavbar";
+import Timenavbar from "../components/timenavbar";
 import Day from "../components/day";
 
 
@@ -11,7 +11,7 @@ function Exams() {
                 <div className="top-orange"></div>
                 <div className="top-dark"></div>
 
-                <Examsnavbar />
+                <Timenavbar />
                 <Day />
 
 
